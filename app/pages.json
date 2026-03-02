@@ -1,0 +1,124 @@
+{
+	"pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+		{
+			"path": "pages/welcome/welcome",
+			"style": {
+				"navigationStyle": "custom",
+				"backgroundColor": "#FFFFFF"
+			}
+		},
+		{
+			"path": "pages/login/login",
+			"style": {
+				"navigationBarTitleText": "登录",
+				"navigationBarBackgroundColor": "#FFFFFF",
+				"backgroundColor": "#FFFFFF"
+			}
+		},
+		{
+			"path": "pages/home/home",
+			"style": {
+				"navigationBarTitleText": "首页",
+				"navigationStyle": "custom",
+				"backgroundColor": "#FFFFFF"
+			}
+		},
+		{
+			"path": "pages/qa/qa",
+			"style": {
+				"navigationStyle": "custom",
+				"backgroundColor": "#f0f4f8"
+			}
+		},
+		{
+			"path": "pages/maintenance/task-list",
+			"style": {
+				"navigationStyle": "custom",
+				"backgroundColor": "#f0f4f8"
+			}
+		},
+		{
+			"path": "pages/maintenance/task-detail",
+			"style": {
+				"navigationStyle": "custom",
+				"backgroundColor": "#f0f4f8"
+			}
+		},
+		{
+			"path": "pages/spare/requisition",
+			"style": {
+				"navigationStyle": "custom",
+				"backgroundColor": "#f0f4f8"
+			}
+		},
+		{
+			"path": "pages/spare/inbound",
+			"style": {
+				"navigationStyle": "custom",
+				"backgroundColor": "#f0f4f8"
+			}
+		},
+		{
+			"path": "pages/repair/index",
+			"style": {
+				"navigationStyle": "custom",
+				"backgroundColor": "#f0f4f8"
+			}
+		},
+		{
+			"path": "pages/repair/submit",
+			"style": {
+				"navigationStyle": "custom",
+				"backgroundColor": "#f0f4f8"
+			}
+		},
+		{
+			"path": "pages/repair/detail",
+			"style": {
+				"navigationStyle": "custom",
+				"backgroundColor": "#f0f4f8"
+			}
+		},
+		{
+			"path": "pages/tool/mount",
+			"style": {
+				"navigationStyle": "custom",
+				"backgroundColor": "#f0f4f8"
+			}
+		},
+		{
+			"path": "pages/message/index",
+			"style": {
+				"navigationStyle": "custom",
+				"backgroundColor": "#f0f4f8"
+			}
+		},
+		{
+			"path": "pages/message/detail",
+			"style": {
+				"navigationStyle": "custom",
+				"backgroundColor": "#f0f4f8"
+			}
+		},
+		{
+			"path": "pages/profile/index",
+			"style": {
+				"navigationStyle": "custom",
+				"backgroundColor": "#f0f4f8"
+			}
+		},
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "uni-app"
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "uni-app",
+		"navigationBarBackgroundColor": "#FFFFFF",
+		"backgroundColor": "#FFFFFF"
+	},
+	"uniIdRouter": {}
+}

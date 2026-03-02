@@ -1,0 +1,47 @@
+# =============================================
+# Next-Generation-MES .gitignore
+# 江川智联科技股份有限公司
+# =============================================
+
+# ------ .NET / C# ------
+bin/
+obj/
+*.user
+*.suo
+.vs/
+publish/
+*.nupkg
+*.snupkg
+launchSettings.json
+
+# ------ Node / Vue ------
+node_modules/
+dist/
+.cache/
+.parcel-cache/
+*.local
+
+# ------ 环境变量 / 敏感配置 ------
+.env
+.env.local
+.env.*.local
+appsettings.Development.json
+appsettings.Production.json
+appsettings.*.json
+
+# ------ IDE ------
+.idea/
+.vscode/settings.json
+*.DS_Store
+Thumbs.db
+
+# ------ Docker ------
+deploy/docker-compose/.env
+
+# ------ 日志 ------
+logs/
+*.log
+
+# ------ 测试覆盖率 ------
+coverage/
+TestResults/
