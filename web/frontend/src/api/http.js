@@ -22,21 +22,26 @@ function showErr(msg) {
 }
 
 http.interceptors.response.use(
+  // HTTP 2xx 状态码：透传原始响应，由业务层自行判断 code 字段
   res => res,
   err => {
     if (!err.response) {
-      // 网络不通 / 后端未启动
       showErr('无法连接服务器，请确认后端已启动')
       return Promise.reject(new Error('网络错误'))
     }
     const status = err.response.status
     const msg    = err.response.data?.message || err.response.data?.Message || err.message
+    // 401 HTTP 状态码：Token 失效，强制跳转登录
     if (status === 401) {
-      sessionStorage.clear()
-      window.location.href = '/login'
+      // 如果当前就在登录页则不跳转（避免循环）
+      if (!window.location.pathname.includes('/login')) {
+        sessionStorage.clear()
+        window.location.href = '/login'
+      }
     } else if (status === 500) {
       showErr('服务器内部错误，请联系管理员')
-    } else {
+    } else if (status !== 400) {
+      // 400 由业务层处理，其他错误统一提示
       showErr(msg || `请求失败(${status})`)
     }
     return Promise.reject(new Error(msg || String(status)))

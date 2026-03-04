@@ -92,7 +92,7 @@
             <th v-if="vc.createdBy">创建人</th>
             <th v-if="vc.createdAt">创建时间</th>
             <th v-if="vc.updatedAt">更新时间</th>
-            <th style="width:140px">操作</th>
+            <th style="width:160px">操作</th>
           </tr>
         </thead>
         <tbody>
@@ -574,7 +574,7 @@ onMounted(() => { initCols(); fetchData() })
 .tw { overflow-x: auto; }
 table { width: 100%; border-collapse: collapse; font-size: 13px; }
 th { text-align: left; padding: 9px 14px; font-size: 10.5px; font-weight: 700; color: var(--text-muted); background: var(--bg); border-bottom: 1px solid var(--border); text-transform: uppercase; letter-spacing: .05em; white-space: nowrap; }
-td { padding: 10px 14px; border-bottom: 1px solid var(--border); color: var(--text-secondary); white-space: nowrap; max-width: 200px; overflow: hidden; text-overflow: ellipsis; }
+td { padding: 10px 14px; border-bottom: 1px solid var(--border); color: var(--text-secondary); white-space: nowrap; max-width: 200px; overflow: hidden; text-overflow: ellipsis; vertical-align: middle; }
 tr:last-child td { border-bottom: none; }
 tr:hover td { background: rgba(59,91,252,0.02); }
 tr.row-checked td { background: var(--primary-light); }
@@ -603,7 +603,7 @@ tr.row-checked td { background: var(--primary-light); }
 .tag-pill { display: inline-block; padding: 1px 7px; border-radius: 4px; font-size: 11px; font-weight: 500; background: var(--bg); color: var(--text-secondary); margin-right: 4px; border: 1px solid var(--border); }
 
 /* 操作链接 */
-.td-actions { display: flex; gap: 6px; }
+.td-actions { display: flex; gap: 6px; flex-wrap: nowrap; align-items: center; white-space: nowrap; }
 .act-link { font-size: 12.5px; font-weight: 500; color: var(--primary); cursor: pointer; padding: 2px 6px; border-radius: 4px; transition: background .15s; }
 .act-link:hover { background: var(--primary-light); }
 .act-danger { color: var(--danger); }

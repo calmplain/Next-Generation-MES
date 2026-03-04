@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>HumesMES.Domain</RootNamespace>
+    <AssemblyName>HumesMES.Domain</AssemblyName>
+    <Description>领域层 —— 实体、枚举、仓储接口（无任何外部依赖）</Description>
+  </PropertyGroup>
+</Project>

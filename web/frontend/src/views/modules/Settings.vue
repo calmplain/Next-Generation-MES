@@ -90,7 +90,6 @@
 import { computed } from 'vue'
 import { useRouter } from 'vue-router'
 import { useAuthStore } from '@/stores/auth.js'
-import { logout } from '@/api/http.js'
 import { useConfirm } from '@/composables/useConfirm.js'
 
 const { confirm } = useConfirm()
@@ -107,7 +106,7 @@ const roleLabel = computed(() => roleMap[userInfo.value?.role] || userInfo.value
 async function handleLogout() {
   try {
     await confirm({ title:'退出登录', message:'确定要退出当前账号并返回登录页吗？', type:'warning', confirmText:'退出登录' })
-    logout()
+    authStore.logout()   // 清除 Pinia token + sessionStorage
     router.push('/login')
   } catch { /* 取消 */ }
 }

@@ -21,7 +21,14 @@ const routes = [
       { path: 'tool',       component: () => import('@/views/modules/Tool.vue') },
       { path: 'alarm',      component: () => import('@/views/modules/Alarm.vue') },
       { path: 'andon',      component: () => import('@/views/modules/Andon.vue') },
-      { path: 'equipment',  component: () => import('@/views/modules/Equipment.vue') },
+      { path: 'equipment/org',      component: () => import('@/views/equipment/EquipOrg.vue')      },
+      { path: 'equipment/list',     component: () => import('@/views/equipment/EquipList.vue')     },
+      { path: 'equipment/asset',    component: () => import('@/views/equipment/EquipAsset.vue')    },
+      { path: 'equipment/spare',    component: () => import('@/views/equipment/EquipSpare.vue')    },
+      { path: 'equipment/history',  component: () => import('@/views/equipment/EquipHistory.vue')  },
+      { path: 'equipment/repair',   component: () => import('@/views/equipment/EquipRepair.vue')   },
+      { path: 'equipment/maintain', component: () => import('@/views/equipment/EquipMaintain.vue') },
+      { path: 'equipment/inspect',  component: () => import('@/views/equipment/EquipInspect.vue')  },
       { path: 'material',   component: () => import('@/views/modules/Material.vue') },
       { path: 'production', component: () => import('@/views/modules/Production.vue') },
       { path: 'warehouse',  component: () => import('@/views/modules/Warehouse.vue') },
@@ -54,11 +61,13 @@ const router = createRouter({
 })
 
 router.beforeEach((to) => {
+  const auth = useAuthStore()
+  // DEV_BYPASS 模式下同样需要响应主动退出登录
   if (DEV_BYPASS) {
-    if (to.path === '/login') return { path: '/' }
+    if (to.path === '/login' && auth.isLoggedIn) return { path: '/' }
+    if (to.path !== '/login' && !auth.isLoggedIn) return { path: '/login' }
     return
   }
-  const auth = useAuthStore()
   if (!to.meta?.public && !auth.isLoggedIn) return { path: '/login' }
   if (to.path === '/login' && auth.isLoggedIn) return { path: '/' }
 })

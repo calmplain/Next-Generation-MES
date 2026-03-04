@@ -137,7 +137,7 @@
               <th style="width:78px">审核人</th>
               <th style="width:134px">审核时间</th>
               <th style="min-width:100px">备注</th>
-              <th style="width:90px">操作</th>
+              <th style="width:120px">操作</th>
             </tr>
           </thead>
           <tbody>
@@ -402,7 +402,7 @@ function doPreview(row) { previewRow.value = row; previewOpen.value = true }
 .tw { overflow-x:auto; }
 table { width:100%; border-collapse:collapse; font-size:13px; }
 th { text-align:left; padding:9px 14px; font-size:10.5px; font-weight:700; color:var(--text-muted); background:var(--bg); border-bottom:1px solid var(--border); text-transform:uppercase; letter-spacing:.05em; white-space:nowrap; position:sticky; top:0; z-index:1; }
-td { padding:10px 14px; border-bottom:1px solid var(--border); color:var(--text-secondary); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+td { padding:10px 14px; border-bottom:1px solid var(--border); color:var(--text-secondary); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; vertical-align:middle; }
 tr:last-child td { border-bottom:none; }
 tr:hover td { background:rgba(59,91,252,.02); }
 tr.row-checked td { background:var(--primary-light); }
@@ -427,7 +427,7 @@ tr.row-checked td { background:var(--primary-light); }
 .tag-pill { display:inline-block; padding:1px 7px; border-radius:4px; font-size:11px; font-weight:500; background:var(--bg); color:var(--text-secondary); border:1px solid var(--border); font-family:'SF Mono','Cascadia Code',monospace; }
 
 /* 操作 */
-.td-actions { display:flex; gap:6px; }
+.td-actions { display:flex; gap:6px; flex-wrap:nowrap; align-items:center; white-space:nowrap; }
 .act-link { font-size:12.5px; font-weight:500; color:var(--primary); cursor:pointer; padding:2px 6px; border-radius:4px; transition:background .15s; white-space:nowrap; }
 .act-link:hover { background:var(--primary-light); }
 

@@ -303,7 +303,18 @@ const RAW_MAIN = [
   { key:'material',   titleKey:'materialManage',   path:'/material',   bgColor:'var(--primary-light)',iconColor:'var(--primary)',svgPath:IC.material  },
   { key:'production', titleKey:'productionManage', path:'/production', bgColor:'var(--success-light)',iconColor:'var(--success)',svgPath:IC.production},
   { key:'quality',    titleKey:'qualityManage',    path:'/quality',    bgColor:'var(--warning-light)',iconColor:'var(--warning)',svgPath:IC.shield    },
-  { key:'equipment',  titleKey:'equipmentManage',  path:'/equipment',  bgColor:'var(--teal-light)',   iconColor:'var(--teal)',   svgPath:IC.monitor   },
+  { key:'equipment',  titleKey:'equipmentManage',  bgColor:'var(--teal-light)',   iconColor:'var(--teal)',   svgPath:IC.monitor,
+    children:[
+      { key:'equip-org',      titleKey:'equipOrgManage', path:'/equipment/org'      },
+      { key:'equip-list',     titleKey:'equipList',      path:'/equipment/list'     },
+      { key:'equip-asset',    titleKey:'equipAsset',     path:'/equipment/asset'    },
+      { key:'equip-spare',    titleKey:'equipSpare',     path:'/equipment/spare'    },
+      { key:'equip-history',  titleKey:'equipHistory',   path:'/equipment/history'  },
+      { key:'equip-repair',   titleKey:'equipRepair',    path:'/equipment/repair'   },
+      { key:'equip-maintain', titleKey:'equipMaintain',  path:'/equipment/maintain' },
+      { key:'equip-inspect',  titleKey:'equipInspect',   path:'/equipment/inspect'  },
+    ]
+  },
   { key:'dnc',        titleKey:'dncManage',        bgColor:'#E0F2FE',  iconColor:'#0284C7',           svgPath:IC.dnc,
     children:[
       { key:'dnc-list',     titleKey:'dncList',     path:'/dnc/list'     },
